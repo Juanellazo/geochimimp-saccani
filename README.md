@@ -1,4 +1,4 @@
-# GeoChemImp — Diagramas de discriminación Saccani (Nb–Th, Dy–Yb)
+# GeoChemImp — Diagrama de discriminación de Saccani (Nb–Th, Dy–Yb)
 
 Programa con interfaz gráfica en español para los
 **diagramas de discriminación de Saccani** (Th, Nb, Dy, Yb):
