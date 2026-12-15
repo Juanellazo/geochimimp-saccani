@@ -1,0 +1,16 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+# Archivos internos / del sistema
+BITACORA.md
+.directory
+.stfolder/
+# Compañeros de la carpeta scripts/Diagrama saccani (no van al repo)
+/Daigrama Saccani.py
+/Sun_McDonough_GSL_1989.pdf
+/vista_previa_gui.png
